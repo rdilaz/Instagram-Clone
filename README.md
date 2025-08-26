@@ -1,19 +1,33 @@
-# Getting Started
-Install the dependencies and run the project
+## Oldagram / Instagram Clone (Scrimba Project)
+
+Build of a simple, single-page Instagram-style feed.
+
+### Showcase
+
+![Project demo GIF](instagram-clone-showcase.gif)
+
+### Features
+
+- Minimal Instagram-style UI (header, posts, actions)
+- Static data with avatars and post images
+- Like and comment UI elements (non-persistent)
+
+### Tech Stack
+
+- HTML, CSS, JavaScript
+
+### Project Structure
+
 ```
-npm install
-npm start
+Instagram-Clone/
+  icons/              # SVG icons
+  images/             # Avatars, post images, UI icons
+  index.html          # App markup
+  index.css           # Styles
+  index.js            # App logic
+  README.md           # This file
 ```
 
-Head over to https://vitejs.dev/ to learn more about configuring vite
-## About Scrimba
+### Credits
 
-At Scrimba our goal is to create the best possible coding school at the cost of a gym membership! 💜
-If we succeed with this, it will give anyone who wants to become a software developer a realistic shot at succeeding, regardless of where they live and the size of their wallets 🎉
-The Fullstack Developer Path aims to teach you everything you need to become a Junior Developer, or you could take a deep-dive with one of our advanced courses 🚀
-
-- [Our courses](https://scrimba.com/courses)
-- [The Frontend Career Path](https://scrimba.com/fullstack-path-c0fullstack)
-- [Become a Scrimba Pro member](https://scrimba.com/pricing)
-
-Happy Coding!
+This project was hugely inspired by the lessons from the "Essential CSS" section of the Fullstack Path on Scrimba. Huge thanks to the team at [Scrimba](https://scrimba.com/) for the excellent course material.
