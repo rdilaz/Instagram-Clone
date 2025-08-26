@@ -1,0 +1,132 @@
+html, body {
+    margin: 0px auto;;
+    padding: 0;
+    width: 375px;
+    border-right: 1px solid;
+    border-left: 1px solid;
+    font-family: "Source Sans 3", sans-serif;
+}
+
+/* typography */
+
+
+/* header */
+#logo-img{
+    width: 127px;
+    object-fit: contain;
+}
+
+#avatar-img{
+    border-radius: 50%;
+    height: 34px;
+    margin-right: 10px;
+}
+
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #C6C6C6;
+    padding: 5px;
+}
+
+/* main */
+
+/* post */
+
+/* post - user info */
+.post-user-info {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+}
+
+.post-pfp-img{
+    border-radius: 50%;
+    width: 34px;
+    object-fit: contain;
+}
+
+/* post - user info - text*/
+.post-user-info-text-container{
+    margin-left: 10px;
+}
+
+.post-username{
+    font-size: 13px;
+    font-weight: bold;
+    margin: 0px;
+}
+
+.post-location{
+    font-size: 12px;
+    font-weight: 400;
+    margin: 0px;
+}
+
+/* post - img */
+.post-img{
+    max-width: 100%;
+}
+
+/* post - icons */
+.icon{
+    height: 22px;
+    width: 22px;
+    margin: 10px 5px;
+}
+
+.heart-icon:hover,
+.comment-icon:hover,
+#dm-icon:hover {
+    opacity: 10%;
+}
+
+.heart-icon {
+  fill: none;
+  color: #000;
+}
+
+.heart-icon.liked {
+  fill: red;
+  color: red;
+}
+
+
+/* post- likes */
+.post-likes{
+    font-size: 13px;
+    margin: 0px;
+    margin-left: 5px;
+}
+
+/* post- caption */
+.post-caption p{
+    font-size: 13px;
+    margin-left: 5px;
+}
+
+.post-username{
+    margin-right: 2px;
+}
+
+
+/* post-comment */
+
+.comment-input {
+    width: 95%;
+    border: none;
+    padding: 8px 5px;
+    margin: 0 0 5px 3px; /* top, right, bottom, left */
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 13px;
+}
+
+.comment-input:focus {
+    outline: none;
+}
+
+.comments-section p {
+    font-size: 13px;
+    margin: 0 0 3px 5px; /* Adjust bottom margin as needed */
+}
